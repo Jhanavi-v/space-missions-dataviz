@@ -7795,15 +7795,15 @@ a.anchor-link {
 </style>
 <!-- End of mermaid configuration --></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
-<main><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=ccd2ca6c">
+<main><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ccd2ca6c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [33]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 
 <span class="n">BASE</span> <span class="o">=</span> <span class="s2">"https://raw.githubusercontent.com/Jhanavi-v/space-missions-dataviz/main/data/"</span>
 
@@ -7820,6 +7820,1113 @@ a.anchor-link {
     <span class="nb">print</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
 </pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>
+==================================================
+LAUNCHES — shape (7500, 20)
+==================================================
+['launch_id', 'date', 'year', 'month', 'rocket', 'launch_site', 'country', 'operator', 'mission_type', 'orbit', 'payload_mass_kg', 'n_payloads', 'launch_success', 'failure_mode', 'crewed', 'crew_size', 'booster_reused', 'launch_cost_m_usd', 'rocket_era', 'rocket_type']
+  launch_id        date  year  month         rocket               launch_site  \
+0  SL000001  2015-01-15  2015      1  Long March 3B  Jiuquan Satellite Launch   
+1  SL000002  1988-09-18  1988      9         Juno I   Wallops Flight Facility   
+
+  country operator          mission_type orbit  payload_mass_kg  n_payloads  \
+0   China     CASC  Commercial Satellite   LEO             1335           1   
+1     USA     Army     Human Spaceflight   ISS                5           1   
+
+   launch_success      failure_mode  crewed  crew_size  booster_reused  \
+0               1               NaN       0          0               0   
+1               0  guidance failure       1          1               0   
+
+   launch_cost_m_usd rocket_era rocket_type  
+0               87.2     Modern     orbital  
+1                NaN   Cold War     orbital  
+
+==================================================
+ROCKETS — shape (92, 18)
+==================================================
+['rocket', 'country', 'operator', 'first_flight', 'payload_to_leo_kg', 'payload_to_gto_kg', 'historical_success_rate', 'era', 'rocket_type', 'launch_cost_m_usd_2024', 'cost_per_kg_usd', 'reusable', 'first_stage_engines', 'propellant', 'height_m', 'mass_tonnes', 'launches_total', 'status_2024']
+          rocket country operator  first_flight  payload_to_leo_kg  \
+0  Sputnik (R-7)    USSR    OKB-1          1957                226   
+1       Vostok-K    USSR    OKB-1          1960               2145   
+
+   payload_to_gto_kg  historical_success_rate       era rocket_type  \
+0                108                     0.65  Cold War     orbital   
+1               1029                     0.82  Cold War     orbital   
+
+   launch_cost_m_usd_2024  cost_per_kg_usd  reusable  first_stage_engines  \
+0                     NaN              NaN         0                    2   
+1                     NaN              NaN         0                    8   
+
+  propellant  height_m  mass_tonnes  launches_total     status_2024  
+0    LOX/LH2      27.8        211.0              56  In Development  
+1  N2O4/UDMH      47.3        136.0              42         Retired  
+
+==================================================
+ORGANIZATIONS — shape (81, 12)
+==================================================
+['organization', 'country', 'type', 'founded', 'sector', 'annual_budget_bn_usd', 'launches_total', 'success_rate', 'crewed_missions', 'satellites_operated', 'active_2024', 'notable_program']
+  organization country        type  founded sector  annual_budget_bn_usd  \
+0         NASA     USA  government     1958  civil                 18.97   
+1    Roscosmos  Russia  government     1992  civil                  1.50   
+
+   launches_total  success_rate  crewed_missions  satellites_operated  \
+0             132         0.843               11                    2   
+1               1         0.778               14                  129   
+
+   active_2024        notable_program  
+0            1      Earth Observation  
+1            1  Military Surveillance  
+
+==================================================
+PAYLOADS — shape (10000, 13)
+==================================================
+['payload_id', 'name', 'year', 'type', 'mass_kg', 'orbit', 'owner_country', 'design_lifetime_years', 'operational_status', 'is_crewed', 'dry_mass_kg', 'power_watts', 'commercial']
+  payload_id        name  year               type  mass_kg       orbit  \
+0  PL0000001      O3b-87  1979    Human Transport    193.4  Suborbital   
+1  PL0000002  Pleiades-9  1996  Earth Observation     98.9         ISS   
+
+  owner_country  design_lifetime_years operational_status  is_crewed  \
+0           USA                    NaN            Retired          1   
+1           USA                    6.0        Operational          0   
+
+   dry_mass_kg  power_watts  commercial  
+0        150.5        852.0           0  
+1         68.2       1484.0           1  
+
+==================================================
+LAUNCH_SITES — shape (35, 13)
+==================================================
+['site_name', 'country', 'latitude', 'longitude', 'operator', 'active_from', 'active_to', 'is_active_2024', 'total_launches', 'success_rate', 'altitude_m', 'launch_pads', 'latitude_advantage']
+               site_name          country  latitude  longitude   operator  \
+0    Baikonur Cosmodrome  USSR/Kazakhstan     45.92      63.34  Roscosmos   
+1  Cape Canaveral SLC-40              USA     28.56     -80.58     SpaceX   
+
+   active_from  active_to  is_active_2024  total_launches  success_rate  \
+0         1955       2024               1              86          0.87   
+1         1965       2024               1               3          1.00   
+
+   altitude_m  launch_pads  latitude_advantage  
+0         116            4               0.225  
+1         129            1               0.314  
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e532c043">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [34]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"ORGANIZATIONS columns:"</span><span class="p">,</span> <span class="n">organizations</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">organizations</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"PAYLOADS columns:"</span><span class="p">,</span> <span class="n">payloads</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">payloads</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>ORGANIZATIONS columns: ['organization', 'country', 'type', 'founded', 'sector', 'annual_budget_bn_usd', 'launches_total', 'success_rate', 'crewed_missions', 'satellites_operated', 'active_2024', 'notable_program']
+  organization country        type  founded sector  annual_budget_bn_usd  \
+0         NASA     USA  government     1958  civil                 18.97   
+1    Roscosmos  Russia  government     1992  civil                  1.50   
+2          ESA  Europe  government     1975  civil                  0.29   
+
+   launches_total  success_rate  crewed_missions  satellites_operated  \
+0             132         0.843               11                    2   
+1               1         0.778               14                  129   
+2             157         0.993                2                   37   
+
+   active_2024        notable_program  
+0            1      Earth Observation  
+1            1  Military Surveillance  
+2            1     Weather Monitoring  
+
+PAYLOADS columns: ['payload_id', 'name', 'year', 'type', 'mass_kg', 'orbit', 'owner_country', 'design_lifetime_years', 'operational_status', 'is_crewed', 'dry_mass_kg', 'power_watts', 'commercial']
+  payload_id        name  year               type  mass_kg       orbit  \
+0  PL0000001      O3b-87  1979    Human Transport    193.4  Suborbital   
+1  PL0000002  Pleiades-9  1996  Earth Observation     98.9         ISS   
+2  PL0000003      ATV-69  1993    Technology Demo     57.8         SSO   
+
+  owner_country  design_lifetime_years operational_status  is_crewed  \
+0           USA                    NaN            Retired          1   
+1           USA                    6.0        Operational          0   
+2        Europe                    2.0        Operational          0   
+
+   dry_mass_kg  power_watts  commercial  
+0        150.5        852.0           0  
+1         68.2       1484.0           1  
+2         34.3         27.0           1  
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=48996c8c">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [35]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># --- Merge launches with rockets, launch_sites, organizations ---</span>
+<span class="c1"># Suffix overlapping columns (all 3 tables have 'country' too) to avoid collisions</span>
+
+<span class="n">master</span> <span class="o">=</span> <span class="n">launches</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">rockets</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s2">"rocket"</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">suffixes</span><span class="o">=</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="s2">"_rocket"</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">master</span> <span class="o">=</span> <span class="n">master</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">launch_sites</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s2">"launch_site"</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s2">"site_name"</span><span class="p">,</span>
+    <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">suffixes</span><span class="o">=</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="s2">"_site"</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">master</span> <span class="o">=</span> <span class="n">master</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">organizations</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s2">"operator"</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s2">"organization"</span><span class="p">,</span>
+    <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">suffixes</span><span class="o">=</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="s2">"_org"</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Master table shape:"</span><span class="p">,</span> <span class="n">master</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Columns:"</span><span class="p">,</span> <span class="n">master</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="n">master</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Master table shape: (7500, 62)
+
+Columns: ['launch_id', 'date', 'year', 'month', 'rocket', 'launch_site', 'country', 'operator', 'mission_type', 'orbit', 'payload_mass_kg', 'n_payloads', 'launch_success', 'failure_mode', 'crewed', 'crew_size', 'booster_reused', 'launch_cost_m_usd', 'rocket_era', 'rocket_type', 'country_rocket', 'operator_rocket', 'first_flight', 'payload_to_leo_kg', 'payload_to_gto_kg', 'historical_success_rate', 'era', 'rocket_type_rocket', 'launch_cost_m_usd_2024', 'cost_per_kg_usd', 'reusable', 'first_stage_engines', 'propellant', 'height_m', 'mass_tonnes', 'launches_total', 'status_2024', 'site_name', 'country_site', 'latitude', 'longitude', 'operator_site', 'active_from', 'active_to', 'is_active_2024', 'total_launches', 'success_rate', 'altitude_m', 'launch_pads', 'latitude_advantage', 'organization', 'country_org', 'type', 'founded', 'sector', 'annual_budget_bn_usd', 'launches_total_org', 'success_rate_org', 'crewed_missions', 'satellites_operated', 'active_2024', 'notable_program']
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[35]:</div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>launch_id</th>
+<th>date</th>
+<th>year</th>
+<th>month</th>
+<th>rocket</th>
+<th>launch_site</th>
+<th>country</th>
+<th>operator</th>
+<th>mission_type</th>
+<th>orbit</th>
+<th>...</th>
+<th>type</th>
+<th>founded</th>
+<th>sector</th>
+<th>annual_budget_bn_usd</th>
+<th>launches_total_org</th>
+<th>success_rate_org</th>
+<th>crewed_missions</th>
+<th>satellites_operated</th>
+<th>active_2024</th>
+<th>notable_program</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>SL000001</td>
+<td>2015-01-15</td>
+<td>2015</td>
+<td>1</td>
+<td>Long March 3B</td>
+<td>Jiuquan Satellite Launch</td>
+<td>China</td>
+<td>CASC</td>
+<td>Commercial Satellite</td>
+<td>LEO</td>
+<td>...</td>
+<td>state-owned</td>
+<td>1956.0</td>
+<td>commercial</td>
+<td>NaN</td>
+<td>4.0</td>
+<td>0.979</td>
+<td>12.0</td>
+<td>1343.0</td>
+<td>1.0</td>
+<td>Lunar Exploration</td>
+</tr>
+<tr>
+<th>1</th>
+<td>SL000002</td>
+<td>1988-09-18</td>
+<td>1988</td>
+<td>9</td>
+<td>Juno I</td>
+<td>Wallops Flight Facility</td>
+<td>USA</td>
+<td>Army</td>
+<td>Human Spaceflight</td>
+<td>ISS</td>
+<td>...</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+</tr>
+<tr>
+<th>2</th>
+<td>SL000003</td>
+<td>2020-11-14</td>
+<td>2020</td>
+<td>11</td>
+<td>Antares</td>
+<td>Mahia Peninsula LC-1</td>
+<td>USA</td>
+<td>Northrop</td>
+<td>Communications</td>
+<td>GEO</td>
+<td>...</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+<td>NaN</td>
+</tr>
+</tbody>
+</table>
+<p>3 rows × 62 columns</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=53126af4">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [36]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># --- Data quality check ---</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Total rows:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">master</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Missing organization match:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'organization'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
+      <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">master</span><span class="p">[</span><span class="s1">'organization'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Missing rocket match:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'payload_to_leo_kg'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
+      <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">master</span><span class="p">[</span><span class="s1">'payload_to_leo_kg'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Missing launch site match:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'site_name'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
+      <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">master</span><span class="p">[</span><span class="s1">'site_name'</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Key columns null % ---"</span><span class="p">)</span>
+<span class="n">key_cols</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'payload_mass_kg'</span><span class="p">,</span> <span class="s1">'launch_cost_m_usd'</span><span class="p">,</span> <span class="s1">'cost_per_kg_usd'</span><span class="p">,</span>
+            <span class="s1">'historical_success_rate'</span><span class="p">,</span> <span class="s1">'annual_budget_bn_usd'</span><span class="p">,</span> <span class="s1">'failure_mode'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">master</span><span class="p">[</span><span class="n">key_cols</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Total rows: 7500
+
+Missing organization match: 3859 (51.5%)
+Missing rocket match: 0 (0.0%)
+Missing launch site match: 0 (0.0%)
+
+--- Key columns null % ---
+annual_budget_bn_usd       85.1%
+failure_mode               83.1%
+cost_per_kg_usd            64.8%
+launch_cost_m_usd          64.4%
+payload_mass_kg             0.0%
+historical_success_rate     0.0%
+dtype: str
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e7cd1910">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [37]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">plotly.express</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">px</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">plotly.graph_objects</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">go</span>
+
+<span class="c1"># CVD-safe palette</span>
+<span class="n">GREY</span>      <span class="o">=</span> <span class="s2">"#B0B0B0"</span>
+<span class="n">HIGHLIGHT</span> <span class="o">=</span> <span class="s2">"#E07B39"</span>
+<span class="n">BLUE</span>      <span class="o">=</span> <span class="s2">"#2166AC"</span>
+<span class="n">DARK</span>      <span class="o">=</span> <span class="s2">"#1A1A2E"</span>
+<span class="n">BG</span>        <span class="o">=</span> <span class="s2">"#FFFFFF"</span>
+
+<span class="n">LAYOUT</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span>
+    <span class="n">font</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">family</span><span class="o">=</span><span class="s2">"Arial, sans-serif"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">DARK</span><span class="p">),</span>
+    <span class="n">paper_bgcolor</span><span class="o">=</span><span class="n">BG</span><span class="p">,</span> <span class="n">plot_bgcolor</span><span class="o">=</span><span class="n">BG</span><span class="p">,</span>
+    <span class="n">title</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">font</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">DARK</span><span class="p">),</span> <span class="n">x</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">xanchor</span><span class="o">=</span><span class="s2">"left"</span><span class="p">),</span>
+    <span class="n">xaxis</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">showgrid</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+    <span class="n">yaxis</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">showgrid</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">gridcolor</span><span class="o">=</span><span class="s2">"#EFEFEF"</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+    <span class="n">legend</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">bgcolor</span><span class="o">=</span><span class="s2">"rgba(0,0,0,0)"</span><span class="p">),</span>
+    <span class="n">margin</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">t</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="mi">40</span><span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b95e5cfd">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [38]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">TITLE_FONT</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">DARK</span><span class="p">)</span>
+
+<span class="n">LAYOUT</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span>
+    <span class="n">font</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">family</span><span class="o">=</span><span class="s2">"Arial, sans-serif"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">DARK</span><span class="p">),</span>
+    <span class="n">paper_bgcolor</span><span class="o">=</span><span class="n">BG</span><span class="p">,</span> <span class="n">plot_bgcolor</span><span class="o">=</span><span class="n">BG</span><span class="p">,</span>
+    <span class="n">xaxis</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">showgrid</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+    <span class="n">yaxis</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">showgrid</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">gridcolor</span><span class="o">=</span><span class="s2">"#EFEFEF"</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+    <span class="n">legend</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">bgcolor</span><span class="o">=</span><span class="s2">"rgba(0,0,0,0)"</span><span class="p">),</span>
+    <span class="n">margin</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">t</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">r</span><span class="o">=</span><span class="mi">40</span><span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=73f0daf8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q1 — How has launch cadence shifted between the top 3 spacefaring nations over time?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e8caf10f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [39]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">top3</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"USA"</span><span class="p">,</span> <span class="s2">"China"</span><span class="p">,</span> <span class="s2">"Russia"</span><span class="p">]</span>
+<span class="n">q1</span> <span class="o">=</span> <span class="p">(</span><span class="n">master</span><span class="p">[</span><span class="n">master</span><span class="p">[</span><span class="s2">"country"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">top3</span><span class="p">)]</span>
+      <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"year"</span><span class="p">,</span> <span class="s2">"country"</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"launches"</span><span class="p">))</span>
+
+<span class="n">fig1</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">line</span><span class="p">(</span><span class="n">q1</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"year"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"launches"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"country"</span><span class="p">,</span>
+               <span class="n">color_discrete_map</span><span class="o">=</span><span class="p">{</span><span class="s2">"USA"</span><span class="p">:</span> <span class="n">HIGHLIGHT</span><span class="p">,</span> <span class="s2">"China"</span><span class="p">:</span> <span class="n">BLUE</span><span class="p">,</span> <span class="s2">"Russia"</span><span class="p">:</span> <span class="n">GREY</span><span class="p">},</span>
+               <span class="n">title</span><span class="o">=</span><span class="s2">"China's Launch Pace Now Rivals the US After Decades of American Dominance"</span><span class="p">,</span>
+               <span class="n">labels</span><span class="o">=</span><span class="p">{</span><span class="s2">"launches"</span><span class="p">:</span> <span class="s2">"Launches per Year"</span><span class="p">,</span> <span class="s2">"year"</span><span class="p">:</span> <span class="s2">""</span><span class="p">})</span>
+<span class="n">fig1</span><span class="o">.</span><span class="n">update_traces</span><span class="p">(</span><span class="n">line_width</span><span class="o">=</span><span class="mf">2.5</span><span class="p">)</span>
+<span class="n">fig1</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span><span class="o">**</span><span class="n">LAYOUT</span><span class="p">)</span>
+<span class="n">fig1</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=65dbdf43">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q2 — Does booster reuse actually correlate with lower launch cost per kg?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c69197b2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [40]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">q2</span> <span class="o">=</span> <span class="n">master</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"cost_per_kg_usd"</span><span class="p">])</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">q2</span><span class="p">[</span><span class="s2">"reuse_label"</span><span class="p">]</span> <span class="o">=</span> <span class="n">q2</span><span class="p">[</span><span class="s2">"booster_reused"</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">({</span><span class="mi">1</span><span class="p">:</span> <span class="s2">"Reused Booster"</span><span class="p">,</span> <span class="mi">0</span><span class="p">:</span> <span class="s2">"New Booster"</span><span class="p">})</span>
+
+<span class="n">fig2</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">box</span><span class="p">(</span><span class="n">q2</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"reuse_label"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"cost_per_kg_usd"</span><span class="p">,</span>
+              <span class="n">color</span><span class="o">=</span><span class="s2">"reuse_label"</span><span class="p">,</span>
+              <span class="n">color_discrete_map</span><span class="o">=</span><span class="p">{</span><span class="s2">"Reused Booster"</span><span class="p">:</span> <span class="n">HIGHLIGHT</span><span class="p">,</span> <span class="s2">"New Booster"</span><span class="p">:</span> <span class="n">GREY</span><span class="p">},</span>
+              <span class="n">title</span><span class="o">=</span><span class="s2">"Reused Boosters Cut Launch Cost per kg by More Than Half"</span><span class="p">,</span>
+              <span class="n">labels</span><span class="o">=</span><span class="p">{</span><span class="s2">"cost_per_kg_usd"</span><span class="p">:</span> <span class="s2">"Cost per kg (USD)"</span><span class="p">,</span> <span class="s2">"reuse_label"</span><span class="p">:</span> <span class="s2">""</span><span class="p">})</span>
+<span class="n">fig2</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span><span class="o">**</span><span class="n">LAYOUT</span><span class="p">,</span> <span class="n">showlegend</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">fig2</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=41b1a4b3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q3 — Which rocket types have the best success rates among high-volume rockets?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=77418946">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [41]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">top_rockets</span> <span class="o">=</span> <span class="n">master</span><span class="p">[</span><span class="s2">"rocket"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">15</span><span class="p">)</span><span class="o">.</span><span class="n">index</span>
+<span class="n">q3</span> <span class="o">=</span> <span class="p">(</span><span class="n">master</span><span class="p">[</span><span class="n">master</span><span class="p">[</span><span class="s2">"rocket"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">top_rockets</span><span class="p">)]</span>
+      <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"rocket"</span><span class="p">)[</span><span class="s2">"launch_success"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"launch_success"</span><span class="p">))</span>
+
+<span class="c1"># Highlight top 3 performers instead of a fixed threshold</span>
+<span class="n">q3</span><span class="p">[</span><span class="s2">"color"</span><span class="p">]</span> <span class="o">=</span> <span class="n">GREY</span>
+<span class="n">q3</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">q3</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="o">-</span><span class="mi">3</span><span class="p">:],</span> <span class="s2">"color"</span><span class="p">]</span> <span class="o">=</span> <span class="n">HIGHLIGHT</span>
+
+<span class="n">fig3</span> <span class="o">=</span> <span class="n">go</span><span class="o">.</span><span class="n">Figure</span><span class="p">(</span><span class="n">go</span><span class="o">.</span><span class="n">Bar</span><span class="p">(</span>
+    <span class="n">x</span><span class="o">=</span><span class="n">q3</span><span class="p">[</span><span class="s2">"launch_success"</span><span class="p">],</span> <span class="n">y</span><span class="o">=</span><span class="n">q3</span><span class="p">[</span><span class="s2">"rocket"</span><span class="p">],</span> <span class="n">orientation</span><span class="o">=</span><span class="s2">"h"</span><span class="p">,</span>
+    <span class="n">marker_color</span><span class="o">=</span><span class="n">q3</span><span class="p">[</span><span class="s2">"color"</span><span class="p">],</span>
+    <span class="n">text</span><span class="o">=</span><span class="n">q3</span><span class="p">[</span><span class="s2">"launch_success"</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span> <span class="n">textposition</span><span class="o">=</span><span class="s2">"outside"</span>
+<span class="p">))</span>
+
+<span class="n">custom_layout</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="o">**</span><span class="n">LAYOUT</span><span class="p">,</span>
+    <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"Cosmos-3M, Rokot, and Cyclone-2 Lead All High-Volume Rockets on Reliability"</span><span class="p">,</span>
+    <span class="s2">"title_font"</span><span class="p">:</span> <span class="n">TITLE_FONT</span><span class="p">,</span>
+    <span class="s2">"title_x"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="s2">"xaxis"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">tickformat</span><span class="o">=</span><span class="s2">".0%"</span><span class="p">,</span> <span class="nb">range</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.15</span><span class="p">],</span> <span class="n">showgrid</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+<span class="p">}</span>
+<span class="n">fig3</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span><span class="o">**</span><span class="n">custom_layout</span><span class="p">)</span>
+<span class="n">fig3</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3a7a43c1">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q4 — How does payload mass vary across orbit types and mission types?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=20e30147">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [42]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">top_orbits</span> <span class="o">=</span> <span class="n">master</span><span class="p">[</span><span class="s2">"orbit"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">index</span>
+<span class="n">q4</span> <span class="o">=</span> <span class="n">master</span><span class="p">[</span><span class="n">master</span><span class="p">[</span><span class="s2">"orbit"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">top_orbits</span><span class="p">)]</span>
+
+<span class="n">fig4</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">box</span><span class="p">(</span><span class="n">q4</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"orbit"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"payload_mass_kg"</span><span class="p">,</span>
+              <span class="n">color_discrete_sequence</span><span class="o">=</span><span class="p">[</span><span class="n">HIGHLIGHT</span><span class="p">])</span>
+
+<span class="n">fig4</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span>
+    <span class="n">title</span><span class="o">=</span><span class="s2">"GEO and Heavy-Lift Orbits Carry Dramatically Heavier Payloads Than LEO"</span><span class="p">,</span>
+    <span class="n">title_font</span><span class="o">=</span><span class="n">TITLE_FONT</span><span class="p">,</span> <span class="n">title_x</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+    <span class="o">**</span><span class="n">LAYOUT</span>
+<span class="p">)</span>
+<span class="n">fig4</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e4c6bc8f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q5 — Which countries dominate which orbit types?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1beae1a2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [43]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">top_countries</span> <span class="o">=</span> <span class="n">master</span><span class="p">[</span><span class="s2">"country"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">index</span>
+<span class="n">q5</span> <span class="o">=</span> <span class="p">(</span><span class="n">master</span><span class="p">[</span><span class="n">master</span><span class="p">[</span><span class="s2">"country"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">top_countries</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">master</span><span class="p">[</span><span class="s2">"orbit"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">top_orbits</span><span class="p">)]</span>
+      <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"country"</span><span class="p">,</span> <span class="s2">"orbit"</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"count"</span><span class="p">))</span>
+
+<span class="n">fig5</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">q5</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"country"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"count"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"orbit"</span><span class="p">,</span> <span class="n">barmode</span><span class="o">=</span><span class="s2">"stack"</span><span class="p">)</span>
+
+<span class="n">fig5</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span>
+    <span class="n">title</span><span class="o">=</span><span class="s2">"The US Spreads Across Every Orbit Type; Other Nations Concentrate in Fewer"</span><span class="p">,</span>
+    <span class="n">title_font</span><span class="o">=</span><span class="n">TITLE_FONT</span><span class="p">,</span> <span class="n">title_x</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+    <span class="o">**</span><span class="n">LAYOUT</span>
+<span class="p">)</span>
+<span class="n">fig5</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=245d8335">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q6 — How has the mix of government vs. commercial mission types evolved?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1d8bc42a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [44]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">gov_types</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Government Satellite"</span><span class="p">,</span> <span class="s2">"Military"</span><span class="p">,</span> <span class="s2">"Scientific Research"</span><span class="p">,</span> <span class="s2">"Human Spaceflight"</span><span class="p">]</span>
+<span class="n">master</span><span class="p">[</span><span class="s2">"mission_class"</span><span class="p">]</span> <span class="o">=</span> <span class="n">master</span><span class="p">[</span><span class="s2">"mission_type"</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+    <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="s2">"Government/Scientific"</span> <span class="k">if</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">gov_types</span> <span class="k">else</span> <span class="s2">"Commercial"</span>
+<span class="p">)</span>
+<span class="n">q6</span> <span class="o">=</span> <span class="n">master</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"year"</span><span class="p">,</span> <span class="s2">"mission_class"</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"launches"</span><span class="p">)</span>
+
+<span class="n">fig6</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">area</span><span class="p">(</span><span class="n">q6</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"year"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"launches"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"mission_class"</span><span class="p">,</span>
+               <span class="n">color_discrete_map</span><span class="o">=</span><span class="p">{</span><span class="s2">"Government/Scientific"</span><span class="p">:</span> <span class="n">GREY</span><span class="p">,</span> <span class="s2">"Commercial"</span><span class="p">:</span> <span class="n">HIGHLIGHT</span><span class="p">})</span>
+
+<span class="n">fig6</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span>
+    <span class="n">title</span><span class="o">=</span><span class="s2">"Commercial Missions Have Overtaken Government Launches Since the 2010s"</span><span class="p">,</span>
+    <span class="n">title_font</span><span class="o">=</span><span class="n">TITLE_FONT</span><span class="p">,</span> <span class="n">title_x</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+    <span class="o">**</span><span class="n">LAYOUT</span>
+<span class="p">)</span>
+<span class="n">fig6</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d67e4a6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q7 — Do major space agencies' success rates differ meaningfully?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=14f21d0b">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [45]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">q7</span> <span class="o">=</span> <span class="n">master</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"organization"</span><span class="p">])</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">top_orgs</span> <span class="o">=</span> <span class="n">q7</span><span class="p">[</span><span class="s2">"organization"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">index</span>
+<span class="n">q7</span> <span class="o">=</span> <span class="p">(</span><span class="n">q7</span><span class="p">[</span><span class="n">q7</span><span class="p">[</span><span class="s2">"organization"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">top_orgs</span><span class="p">)]</span>
+      <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"organization"</span><span class="p">)[</span><span class="s2">"launch_success"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"launch_success"</span><span class="p">))</span>
+<span class="n">q7</span><span class="p">[</span><span class="s2">"color"</span><span class="p">]</span> <span class="o">=</span> <span class="n">GREY</span>
+<span class="n">q7</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">q7</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="o">-</span><span class="mi">3</span><span class="p">:],</span> <span class="s2">"color"</span><span class="p">]</span> <span class="o">=</span> <span class="n">HIGHLIGHT</span>
+
+<span class="n">fig7</span> <span class="o">=</span> <span class="n">go</span><span class="o">.</span><span class="n">Figure</span><span class="p">(</span><span class="n">go</span><span class="o">.</span><span class="n">Bar</span><span class="p">(</span>
+    <span class="n">x</span><span class="o">=</span><span class="n">q7</span><span class="p">[</span><span class="s2">"launch_success"</span><span class="p">],</span> <span class="n">y</span><span class="o">=</span><span class="n">q7</span><span class="p">[</span><span class="s2">"organization"</span><span class="p">],</span> <span class="n">orientation</span><span class="o">=</span><span class="s2">"h"</span><span class="p">,</span>
+    <span class="n">marker_color</span><span class="o">=</span><span class="n">q7</span><span class="p">[</span><span class="s2">"color"</span><span class="p">],</span>
+    <span class="n">text</span><span class="o">=</span><span class="n">q7</span><span class="p">[</span><span class="s2">"launch_success"</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span> <span class="n">textposition</span><span class="o">=</span><span class="s2">"outside"</span>
+<span class="p">))</span>
+
+<span class="n">custom_layout7</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="o">**</span><span class="n">LAYOUT</span><span class="p">,</span>
+    <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"Established Agencies Cluster Above 85% Success — With Notable Exceptions"</span><span class="p">,</span>
+    <span class="s2">"title_font"</span><span class="p">:</span> <span class="n">TITLE_FONT</span><span class="p">,</span>
+    <span class="s2">"title_x"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="s2">"xaxis"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">tickformat</span><span class="o">=</span><span class="s2">".0%"</span><span class="p">,</span> <span class="nb">range</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.15</span><span class="p">],</span> <span class="n">showgrid</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span>
+<span class="p">}</span>
+<span class="n">fig7</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span><span class="o">**</span><span class="n">custom_layout7</span><span class="p">)</span>
+<span class="n">fig7</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4af59988">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q8 — Which launch sites achieve the best success rates relative to their launch volume?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0270aac2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [46]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">q8</span> <span class="o">=</span> <span class="p">(</span><span class="n">master</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"launch_site"</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">total</span><span class="o">=</span><span class="p">(</span><span class="s2">"launch_success"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">),</span> <span class="n">success_rate</span><span class="o">=</span><span class="p">(</span><span class="s2">"launch_success"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">))</span>
+      <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">query</span><span class="p">(</span><span class="s2">"total &gt;= 30"</span><span class="p">))</span>
+
+<span class="n">fig8</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">q8</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"total"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"success_rate"</span><span class="p">,</span> <span class="n">hover_name</span><span class="o">=</span><span class="s2">"launch_site"</span><span class="p">,</span>
+                   <span class="n">color</span><span class="o">=</span><span class="s2">"success_rate"</span><span class="p">,</span> <span class="n">color_continuous_scale</span><span class="o">=</span><span class="p">[</span><span class="n">GREY</span><span class="p">,</span> <span class="n">HIGHLIGHT</span><span class="p">])</span>
+
+<span class="n">custom_layout8</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="o">**</span><span class="n">LAYOUT</span><span class="p">,</span>
+    <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"High-Volume Launch Sites Aren't Always the Most Reliable"</span><span class="p">,</span>
+    <span class="s2">"title_font"</span><span class="p">:</span> <span class="n">TITLE_FONT</span><span class="p">,</span>
+    <span class="s2">"title_x"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="s2">"yaxis"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">tickformat</span><span class="o">=</span><span class="s2">".0%"</span><span class="p">,</span> <span class="n">gridcolor</span><span class="o">=</span><span class="s2">"#EFEFEF"</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">showgrid</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
+<span class="p">}</span>
+<span class="n">fig8</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span><span class="o">**</span><span class="n">custom_layout8</span><span class="p">)</span>
+<span class="n">fig8</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fafd9cf0">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q9 — How has average payload mass to LEO changed by rocket era (Cold War → Modern)?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1d168b7e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [47]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">q9</span> <span class="o">=</span> <span class="p">(</span><span class="n">master</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"rocket_era"</span><span class="p">])</span>
+      <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"year"</span><span class="p">,</span> <span class="s2">"rocket_era"</span><span class="p">])[</span><span class="s2">"payload_mass_kg"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">reset_index</span><span class="p">())</span>
+
+<span class="n">fig9</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">line</span><span class="p">(</span><span class="n">q9</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"year"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"payload_mass_kg"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"rocket_era"</span><span class="p">,</span>
+               <span class="n">color_discrete_sequence</span><span class="o">=</span><span class="p">[</span><span class="n">GREY</span><span class="p">,</span> <span class="n">BLUE</span><span class="p">,</span> <span class="n">HIGHLIGHT</span><span class="p">])</span>
+<span class="n">fig9</span><span class="o">.</span><span class="n">update_traces</span><span class="p">(</span><span class="n">line_width</span><span class="o">=</span><span class="mf">2.5</span><span class="p">)</span>
+
+<span class="n">fig9</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span>
+    <span class="n">title</span><span class="o">=</span><span class="s2">"Modern Rockets Carry Far Heavier Average Payloads Than Cold War-Era Vehicles"</span><span class="p">,</span>
+    <span class="n">title_font</span><span class="o">=</span><span class="n">TITLE_FONT</span><span class="p">,</span> <span class="n">title_x</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+    <span class="o">**</span><span class="n">LAYOUT</span>
+<span class="p">)</span>
+<span class="n">fig9</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=66603eb3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Q10 — Is there a relationship between an organization's crewed mission experience and its overall success rate?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5d7b5b7e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [48]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">q10</span> <span class="o">=</span> <span class="n">master</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"organization"</span><span class="p">,</span> <span class="s2">"crewed_missions"</span><span class="p">])</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">q10</span> <span class="o">=</span> <span class="p">(</span><span class="n">q10</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"organization"</span><span class="p">)</span>
+       <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">crewed_missions</span><span class="o">=</span><span class="p">(</span><span class="s2">"crewed_missions"</span><span class="p">,</span> <span class="s2">"first"</span><span class="p">),</span>
+            <span class="n">success_rate</span><span class="o">=</span><span class="p">(</span><span class="s2">"launch_success"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">),</span>
+            <span class="n">total</span><span class="o">=</span><span class="p">(</span><span class="s2">"launch_success"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">))</span>
+       <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">query</span><span class="p">(</span><span class="s2">"total &gt;= 10"</span><span class="p">))</span>
+
+<span class="n">fig10</span> <span class="o">=</span> <span class="n">px</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">q10</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"crewed_missions"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"success_rate"</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="s2">"total"</span><span class="p">,</span>
+                   <span class="n">hover_name</span><span class="o">=</span><span class="s2">"organization"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"success_rate"</span><span class="p">,</span>
+                   <span class="n">color_continuous_scale</span><span class="o">=</span><span class="p">[</span><span class="n">GREY</span><span class="p">,</span> <span class="n">HIGHLIGHT</span><span class="p">])</span>
+
+<span class="n">custom_layout10</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="o">**</span><span class="n">LAYOUT</span><span class="p">,</span>
+    <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"Agencies With More Crewed Mission Experience Trend Toward Higher Reliability"</span><span class="p">,</span>
+    <span class="s2">"title_font"</span><span class="p">:</span> <span class="n">TITLE_FONT</span><span class="p">,</span>
+    <span class="s2">"title_x"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="s2">"yaxis"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">tickformat</span><span class="o">=</span><span class="s2">".0%"</span><span class="p">,</span> <span class="n">gridcolor</span><span class="o">=</span><span class="s2">"#EFEFEF"</span><span class="p">,</span> <span class="n">zeroline</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">showgrid</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
+<span class="p">}</span>
+<span class="n">fig10</span><span class="o">.</span><span class="n">update_layout</span><span class="p">(</span><span class="o">**</span><span class="n">custom_layout10</span><span class="p">)</span>
+<span class="n">fig10</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=848f9271">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">socket</span>
+<span class="n">_original_getaddrinfo</span> <span class="o">=</span> <span class="n">socket</span><span class="o">.</span><span class="n">getaddrinfo</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_ipv4_only_getaddrinfo</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">[</span><span class="n">res</span> <span class="k">for</span> <span class="n">res</span> <span class="ow">in</span> <span class="n">_original_getaddrinfo</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="k">if</span> <span class="n">res</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="n">socket</span><span class="o">.</span><span class="n">AF_INET</span><span class="p">]</span>
+<span class="n">socket</span><span class="o">.</span><span class="n">getaddrinfo</span> <span class="o">=</span> <span class="n">_ipv4_only_getaddrinfo</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e9f70459">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="Preliminary-Exploratory-Data-Analysis">Preliminary Exploratory Data Analysis<a class="anchor-link" href="#Preliminary-Exploratory-Data-Analysis">¶</a></h2><p>Before diving into analytical questions, a quick look at the shape and quality of the merged dataset.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1476e109">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [49]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Master dataset: </span><span class="si">{</span><span class="n">master</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> launches × </span><span class="si">{</span><span class="n">master</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> columns</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Date range:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'year'</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="s2">"–"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'year'</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Countries represented:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'country'</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Unique rockets:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'rocket'</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Unique launch sites:"</span><span class="p">,</span> <span class="n">master</span><span class="p">[</span><span class="s1">'launch_site'</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Overall launch success rate:"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">master</span><span class="p">[</span><span class="s1">'launch_success'</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Data types ---"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">master</span><span class="o">.</span><span class="n">dtypes</span><span class="o">.</span><span class="n">value_counts</span><span class="p">())</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Missing data (top 10 columns) ---"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">master</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Master dataset: 7,500 launches × 63 columns
+
+Date range: 1957 – 2024
+Countries represented: 8
+Unique rockets: 89
+Unique launch sites: 35
+Overall launch success rate: 83.1%
+
+--- Data types ---
+str        26
+int64      20
+float64    17
+Name: count, dtype: int64
+
+--- Missing data (top 10 columns) ---
+annual_budget_bn_usd      85.1%
+failure_mode              83.1%
+cost_per_kg_usd           64.8%
+launch_cost_m_usd         64.4%
+launch_cost_m_usd_2024    64.4%
+organization              51.5%
+country_org               51.5%
+founded                   51.5%
+type                      51.5%
+launches_total_org        51.5%
+dtype: str
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f74e9ab7">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="Conclusions">Conclusions<a class="anchor-link" href="#Conclusions">¶</a></h2><p><strong>The Big Idea:</strong> Space launch has transformed from a government-led, Cold War-era pursuit into a commercially-dominated, increasingly reliable global industry.</p>
+<p><strong>Key findings:</strong></p>
+<ol>
+<li>China's launch cadence now rivals the US, ending decades of clear American dominance</li>
+<li>Booster reuse delivers a measurable, substantial reduction in cost per kg to orbit</li>
+<li>A small handful of rockets (Cosmos-3M, Rokot, Cyclone-2) achieve consistently near-perfect reliability, while others — particularly early Cold War-era vehicles — lag far behind</li>
+<li>Commercial missions have overtaken government/scientific launches since the 2010s</li>
+<li>Modern-era rockets carry dramatically heavier average payloads than their Cold War predecessors, reflecting improvements in propulsion and structural efficiency</li>
+<li>Crewed mission experience appears to correlate with higher overall organizational reliability — agencies that have safely flown humans tend to also succeed more often with uncrewed missions</li>
+</ol>
+<p><strong>Dataset limitations:</strong></p>
+<ul>
+<li>~65% of launches lack cost data, limiting the cost analysis to a smaller (but still substantial, ~2,600-launch) subset</li>
+<li>Only ~48% of launches could be matched to a known organization in the reference table, so agency-level findings reflect major/well-documented operators rather than the full universe of launch providers</li>
+</ul>
+<p><strong>Links:</strong></p>
+<ul>
+<li>GitHub repository: <a href="https://github.com/Jhanavi-v/space-missions-dataviz">space-missions-dataviz</a></li>
+<li>Live Streamlit dashboard: <em>(add once deployed)</em></li>
+</ul>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d2c76c4f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [52]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Current working directory:"</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Current working directory: /Users/jhanavi/Documents/space-missions-dataviz
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bce39ebc">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [53]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"data"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">master</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">"data/master_merged.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Saved:"</span><span class="p">,</span> <span class="n">master</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Saved: (7500, 63)
+</pre>
 </div>
 </div>
 </div>
